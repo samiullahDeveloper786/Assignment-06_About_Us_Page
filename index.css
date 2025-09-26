@@ -1,0 +1,358 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(90deg, #f093fb, #f5576c);
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    height: 100vh;
+
+}
+
+.main-container {
+    position: relative;
+    height: 520px;
+    padding: 20px;
+    width: 1000px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    
+}
+
+.content{
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    left: 600px;
+    top: 100px;
+}
+
+.content h1 {
+    font-family: serif;
+    margin-top: 20px;
+    font-size: 40px;
+    word-spacing: 6px;
+    letter-spacing: 5px;
+}
+
+.content p:nth-child(3) {
+    margin-top: 15px;
+    font-size: 12px;
+    width: 370px;
+}
+
+.content-btn {
+    margin-top: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    width: 120px;
+    height: 40px;
+    background-color: #F5586E;
+    color: #ffffff;
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.13);
+    border: none;
+    border-bottom-left-radius: 6px;
+    border-top-right-radius: 6px;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    transition-duration: 500ms;
+}
+
+.content-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.438);
+}
+    
+
+.container1 {
+    position: relative;
+    background-color: #ffffff;
+    width: 170px;
+    height: 180px;
+    padding: 10px;
+    margin-left: 300px;
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.13);
+    cursor: pointer;
+    transition-duration: 500ms;
+}
+
+.container1:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.527);
+}
+
+.container1 > div > img {
+    /* margin-left: 85px;   */
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.container1 p {
+    margin: 10px 0 0 0  ;
+    font-size: 13px;
+    justify-content: left;
+}
+
+.underline {
+    margin-top: 15px;
+    width: 170px;
+    height: 2px;
+    border-radius: 10px;
+    background-color: #0000009f;
+}
+
+
+
+.image {
+    display: flex;
+}
+
+
+.image .div1 img:first-child {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+}
+
+.image .div1 img:nth-child(2) {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: -10px;
+}
+
+.image .div2 img:first-child {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+.image .div2 img:nth-child(2),
+.image .div2 img:nth-child(3),
+.image .div2 img:nth-child(4) {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: -10px;
+}
+
+.image .div3 img:first-child {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+.image .div3 img:nth-child(2), 
+.image .div3 img:nth-child(3),
+.image .div3 img:nth-child(4) {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: -10px;
+}
+
+
+
+
+.image2 {
+    display: flex;
+}
+
+
+
+.image2 .div1 img:first-child {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: 0px;
+}
+
+.image2 .div1 img:nth-child(2), 
+.image2 .div1 img:nth-child(3) {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: -10px;
+}
+
+.image2 .div2 img:first-child {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: 15px;
+}
+
+.image2 .div2 img:nth-child(2), 
+.image2 .div2 img:nth-child(3) {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: -10px;
+}
+
+.image2 .div3 img:first-child {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+.image2 .div3 img:nth-child(2), 
+.image2 .div3 img:nth-child(3),
+.image2 .div3 img:nth-child(4) {
+    border-radius: 50%;
+    margin-top: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    width: 20px;
+    height: 20px;
+    margin-left: -10px;
+}
+
+
+.container2 img {
+    display: flex;
+    /* position: absolute; */
+    margin: -140px 0px 0px 30px;
+    border-radius: 16px;
+    width: 240px;
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.13);
+ 
+}
+
+.container3 {
+    margin-top: 15px;
+    margin-left: 70px;
+    padding: 10px;
+    width: 180px;
+    height: 65px;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.13);
+    border-radius: 16px;
+    transition-duration: 500ms;
+
+}
+
+.container3 p:first-child {
+    font-size: 14px;
+}
+
+.container3 p:nth-child(2) {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
+.container3 p:nth-child(3) {
+    display: inline-block;
+    font-size: 20px;
+    cursor: pointer;
+    transition-duration: 500ms;
+}
+
+.container3 p:nth-child(3):hover {
+    transform: scale(1.5);
+    
+}
+
+.container3 p:nth-child(4) {
+    display: inline-block;
+    font-size: 20px;
+    cursor: pointer;
+    transition-duration: 500ms;
+}
+
+.container3 p:nth-child(4):hover {
+    transform: scale(1.5);
+    
+}
+
+.container3 p:nth-child(5) {
+    display: inline-block;
+    font-size: 20px;
+    cursor: pointer;
+    transition-duration: 500ms;
+}
+
+.container3 p:nth-child(5):hover {
+    transform: scale(1.5);
+    
+}
+
+.container3 p:nth-child(6) {
+    display: inline-block;
+    font-size: 20px;
+    cursor: pointer;
+    transition-duration: 500ms;
+}
+
+.container3 p:nth-child(6):hover {
+    transform: scale(1.5);
+    
+}
+
+.container3 p:nth-child(7) {
+    display: inline-block;
+    font-size: 20px;
+    cursor: pointer;
+    transition-duration: 500ms;
+}
+
+.container3 p:nth-child(7):hover {
+    transform: scale(1.5);
+    
+}
+
+.container3:hover {
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.527);
+}
+.container4 img {
+    display: flex;
+    position: absolute;
+    top: 240px;
+    left: 320px;
+    border-radius: 16px;
+    width: 200px;
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.13);
+
+}
